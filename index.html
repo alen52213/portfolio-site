@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name – Portfolio</title>
+  <!-- Embedded CSS to keep the site self-contained -->
+  <style>
+    /* General resets */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #ffffff;
+    }
+
+    /* Layout helpers */
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    /* Header styling */
+    header {
+      background-color: #004080;
+      color: #ffffff;
+      padding: 1rem 0;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+    }
+
+    header nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    header nav a:hover {
+      color: #d0e0ff;
+    }
+
+    /* Sections */
+    section {
+      padding: 2rem 0;
+    }
+
+    /* Hero section */
+    .hero {
+      background-color: #f5f5f5;
+      text-align: center;
+      padding: 3rem 0;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #004080;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* CV section */
+    .cv h2 {
+      color: #004080;
+      margin-bottom: 1rem;
+    }
+
+    .cv p {
+      margin-bottom: 1rem;
+    }
+
+    .cv .download-link a {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      background-color: #004080;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+
+    .cv .download-link a:hover {
+      background-color: #002e5d;
+    }
+
+    /* Teaching section */
+    .teaching h2 {
+      color: #004080;
+      margin-bottom: 1rem;
+    }
+
+    .teaching p {
+      margin-bottom: 1rem;
+    }
+
+    .video-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .video {
+      flex: 1 1 45%;
+      min-width: 300px;
+    }
+
+    .video iframe {
+      width: 100%;
+      height: 315px;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .video-desc {
+      margin-top: 0.5rem;
+    }
+
+    /* Projects section */
+    .projects h2 {
+      color: #004080;
+      margin-bottom: 1rem;
+    }
+
+    .projects p {
+      margin-bottom: 1rem;
+    }
+
+    .project-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .project {
+      flex: 1 1 45%;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .project img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      margin-bottom: 0.75rem;
+    }
+
+    .project h3 {
+      margin-bottom: 0.5rem;
+      color: #004080;
+    }
+
+    .project-desc {
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #004080;
+      color: #ffffff;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 2rem;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    /* Responsive design */
+    @media (max-width: 768px) {
+      header nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .video,
+      .project {
+        flex-basis: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Your Name</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#cv">CV</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#projects">Modelling Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Welcome to my portfolio</h2>
+        <p>
+          This site showcases my professional experiences, teaching
+          resources, and modelling projects. Feel free to explore the sections
+          below.
+        </p>
+      </div>
+    </section>
+
+    <section id="cv" class="cv">
+      <div class="container">
+        <h2>Curriculum Vitae</h2>
+        <p>
+          Below you can view or download a copy of my CV. Replace
+          <code>cv_placeholder.pdf</code> with your own CV in PDF format and upload it to this repository.
+        </p>
+        <!-- Embed the CV PDF. Upload your own PDF to the repository and update the file name here -->
+        <iframe
+          src="cv_placeholder.pdf"
+          width="100%"
+          height="600"
+          title="CV"
+        ></iframe>
+        <p class="download-link">
+          <a href="cv_placeholder.pdf" download>Download CV (PDF)</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="teaching" class="teaching">
+      <div class="container">
+        <h2>Teaching Videos</h2>
+        <p>
+          Here are some of my recent teaching videos. To customise these, replace
+          the YouTube video IDs in the <code>src</code> attributes and update the
+          descriptions.
+        </p>
+        <div class="video-grid">
+          <div class="video">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/VIDEO_ID_1"
+              title="Teaching video 1"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+            <p class="video-desc">
+              Brief description of teaching video 1. Replace <code>VIDEO_ID_1</code> with
+              your YouTube video ID and update this text.
+            </p>
+          </div>
+          <div class="video">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/VIDEO_ID_2"
+              title="Teaching video 2"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+            <p class="video-desc">
+              Brief description of teaching video 2. Replace <code>VIDEO_ID_2</code> with
+              your YouTube video ID and update this text.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Modelling Projects</h2>
+        <p>
+          A selection of my modelling projects is presented below. Replace the
+          placeholder images and text with your own project details.
+        </p>
+        <div class="project-grid">
+          <div class="project">
+            <!-- Use an external placeholder image for project 1 -->
+            <img
+              src="https://via.placeholder.com/800x600?text=Project+1"
+              alt="Project 1 placeholder"
+            />
+            <h3>Project Title 1</h3>
+            <p class="project-desc">
+              Short description of modelling project 1. Explain the problem you
+              tackled, the methodologies you used, and any key outcomes.
+            </p>
+          </div>
+          <div class="project">
+            <!-- Use an external placeholder image for project 2 -->
+            <img
+              src="https://via.placeholder.com/800x600?text=Project+2"
+              alt="Project 2 placeholder"
+            />
+            <h3>Project Title 2</h3>
+            <p class="project-desc">
+              Short description of modelling project 2. Explain the problem you
+              tackled, the methodologies you used, and any key outcomes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
